@@ -11,7 +11,7 @@
     "img": "images/ICONS/Movement/Laser.png",
     "codes": "laser",
     "min_quantity": 0,
-    "max_quantity": 3,
+    "max_quantity": 4,
     "initial_quantity": 0
   },
   {
@@ -50,7 +50,7 @@
     "img": "images/ICONS/Movement/Spin.png",
     "codes": "spin",
     "min_quantity": 0,
-    "max_quantity": 3,
+    "max_quantity": 4,
     "initial_quantity": 0
   },
   {
