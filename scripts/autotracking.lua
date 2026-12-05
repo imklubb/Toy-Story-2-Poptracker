@@ -458,6 +458,19 @@ local function applySettings(sd)
   setCount("set_coin_check",   num(sd,"coinsanity_checks_bundle_size"))
   setCount("set_coin_recv",    num(sd,"coinsanity_received_bundle_size"))
   setCount("set_toy_recv",     num(sd,"missing_toy_bundle_size"))
+  -- 4.0.1: each level's coin counter tops out at what that level is worth this
+  -- seed (slot_data coin_totals: vanilla, Uniform 99 or rolled), so it turns
+  -- green once every coin is in. The last bundle can overshoot (93 coins in
+  -- bundles of 5 is 19 bundles = 95); the cap shows the real 93.
+  local totals = (num(sd, "coinsanity") ~= 0 and type(sd.coin_totals) == "table") and sd.coin_totals or {}
+  for item_name, code in pairs(AP_ITEM_TO_CODE) do
+    local lvl = item_name:match("^Coin Bundle %- (.+)$")
+    if lvl then
+      local o = obj(code)
+      local cap = tonumber(totals[lvl])
+      if o then o.MaxCount = (cap and cap > 0) and cap or 999 end
+    end
+  end
   setStage("set_coinsanity",       num(sd,"coinsanity"))
   -- Hamm's 50-coin turn-ins (2.2.0). Older seeds have no such key, so a
   -- missing value must mean ON -- that was the only behaviour before the
@@ -703,18 +716,180 @@ function ts2_load_missions(sd)
   setCount("set_missions_req", total)
 end
 
+-- 4.0.1: check marks. A missing toy or Potato Head part that's been handed
+-- over (its level's Missing Toys Token / Give Potato Head His <part> location
+-- is checked), and the Pizza Planet Tokens / Mission Stars / Final Showdown
+-- Tickets once there are as many as this seed's goal asks for, get the check
+-- mark drawn over their own picture -- count and colour stay as they are.
+-- JSON items have no IconMods (that's Lua items only); they take an .Icon
+-- override written "path:mod,mod". PopTracker drops the override when the
+-- item's Active state flips (and when it's clicked), but NOT when a
+-- consumable's count changes, so the mark is rebuilt only when it's missing,
+-- unwanted, or was drawn over the greyed-out picture.
+local CHECK_MOD = "overlay|images/ICONS/Misc/Delivered.png"
+local DELIVERED_BY_LOC = {
+  [1966212166] = "sheep",           -- Andy's House - Missing Toys Token
+  [1966212288] = "soldier",         -- Andy's Neighborhood - Missing Toys Token
+  [1966212384] = "worker_tike",     -- Construction Yard - Missing Toys Token
+  [1966212507] = "duck",            -- Alleys and Gullies - Missing Toys Token
+  [1966212601] = "chick",           -- Al's Toy Barn - Missing Toys Token
+  [1966212710] = "alien",           -- Al's Space Land - Missing Toys Token
+  [1966212797] = "mouse",           -- Elevator Hop - Missing Toys Token
+  [1966212883] = "critter",         -- Al's Penthouse - Missing Toys Token
+  [1966212977] = "passenger_tike",  -- Airport Infiltration - Missing Toys Token
+  [1966213082] = "luggage",         -- Tarmac Trouble - Missing Toys Token
+  [1966212176] = "missing_ear",     -- Andy's House - Give Potato Head His Ear
+  [1966212394] = "missing_eye",     -- Construction Yard - Give Potato Head His Eye
+  [1966212611] = "missing_arm",     -- Al's Toy Barn - Give Potato Head His Arm
+  [1966212807] = "missing_foot",    -- Elevator Hop - Give Potato Head His Foot
+  [1966212987] = "missing_mouth",   -- Airport Infiltration - Give Potato Head His Mouth
+}
+local GOAL_MARK_CODES = { "pizza_planet_token", "mission_star", "final_showdown_ticket" }
+local DELIVERED = {}   -- code -> true once its location is checked
+local MARKED = {}      -- code -> true while its check mark should show
+local PAINTED = {}     -- code -> the Active state the mark was drawn over
+local function hasMark(o)
+  local icon = o.Icon
+  return type(icon) == "string" and icon:find("Delivered.png", 1, true) ~= nil
+end
+local function paintMark(code)
+  local ok, err = pcall(function()
+    local o = obj(code)
+    if not o then return end
+    local active = o.Active and true or false
+    local has = hasMark(o)
+    local want = MARKED[code] and true or false
+    if want == has and (not want or PAINTED[code] == active) then return end
+    if has then          -- an Active flip is the only way to drop the override
+      o.Active = not active
+      o.Active = active
+    end
+    PAINTED[code] = nil
+    if not want then return end
+    local icon = o.Icon
+    if type(icon) ~= "string" or icon == "" then return end
+    o.Icon = icon .. (icon:find(":", 1, true) and "," or ":") .. CHECK_MOD
+    PAINTED[code] = active
+  end)
+  if not ok then print("[TS2] check mark " .. tostring(code) .. ": " .. tostring(err)) end
+end
+local function setMark(code, on)
+  MARKED[code] = on and true or nil
+  paintMark(code)
+end
+local function count(code) return Tracker:ProviderCountForCode(code) or 0 end
+-- How many of each the seed's goal asks for (0 = it doesn't ask).
+local function goalNeeds()
+  local sd = SETTINGS or {}
+  local linear = tonumber(sd.game_mode) == 1
+  local gc = tonumber(sd.goal_conditions) or 0
+  local tokens, tickets = 0, 0
+  if linear then
+    -- the last gate on the way to Final Showdown; every boss beaten
+    for _, k in ipairs({ "bombs_away_token_gate", "slime_time_token_gate",
+                         "toy_barn_encounter_token_gate", "evil_emperor_zurg_token_gate",
+                         "linear_final_showdown_token_gate" }) do
+      tokens = math.max(tokens, tonumber(sd[k]) or 0)
+    end
+    tickets = 4
+  else
+    if gc == 0 or gc == 3 or gc == 4 or gc == 6 then
+      tokens = tonumber(sd.final_showdown_token_gate) or 0
+    end
+    if gc == 1 or gc == 3 or gc == 5 or gc == 6 then
+      tickets = tonumber(sd.defeated_bosses_required) or 0
+    end
+  end
+  return tokens, tickets
+end
+-- Coins: the level's coin counter gets the mark once everything Hamm has in
+-- that level is in hand -- his 50 Coins Token (Vanilla) or every slot this
+-- seed stocks in his shop (Shopsanity). Hamm Checks off: no mark.
+local HAMM_TOKEN_ID = {
+  AH=1966212165, AN=1966212287, CY=1966212383, AaG=1966212506, ATB=1966212600,
+  ASL=1966212709, EH=1966212796, AP=1966212882, AI=1966212976, TT=1966213081,
+}
+local SHOP_SLOT1_ID = 1966219072   -- AH slot 1; +10 per level, +1 per slot
+local COIN_CODE_BY_AB = {
+  AH="coin_andys_house", AN="coin_andys_neighborhood", CY="coin_construction_yard",
+  AaG="coin_alleys_and_gullies", ATB="coin_als_toy_barn", ASL="coin_als_space_land",
+  EH="coin_elevator_hop", AP="coin_als_penthouse", AI="coin_airport_infiltration",
+  TT="coin_tarmac_trouble",
+}
+local function refreshHammMarks()
+  local mode = (hamm_stage and hamm_stage()) or 0
+  local slots = 0
+  if mode == 2 then
+    local n = (shop_items_count and shop_items_count()) or 0
+    local cap = SHOP_MAX_STOCK or 6
+    slots = (n > 0) and math.min(cap, n) or cap
+  end
+  local checked = TS2_CHECKED or {}
+  for ab, code in pairs(COIN_CODE_BY_AB) do
+    local done = false
+    if mode == 1 then
+      done = checked[HAMM_TOKEN_ID[ab]] and true or false
+    elseif mode == 2 then
+      done = true
+      local base = SHOP_SLOT1_ID + 10 * LI_BY_AB[ab]
+      for i = 1, slots do
+        if not checked[base + i - 1] then done = false; break end
+      end
+    end
+    setMark(code, done)
+  end
+end
+local function refreshGoalMarks()
+  if not SETTINGS then
+    for _, c in ipairs(GOAL_MARK_CODES) do setMark(c, false) end
+    return
+  end
+  local tokens, tickets = goalNeeds()
+  setMark("pizza_planet_token", tokens > 0 and count("pizza_planet_token") >= tokens)
+  setMark("final_showdown_ticket", tickets > 0 and count("final_showdown_ticket") >= tickets)
+  -- Mission Stars: a combined count, or every category's quota met
+  local req = TS2_MISSION_REQ or {}
+  local stars = false
+  if next(req) ~= nil then
+    if req.combined then
+      stars = count("mission_star") >= (tonumber(req.combined) or 0)
+    else
+      stars = (missions_ok and missions_ok() == 1) and true or false
+    end
+  end
+  setMark("mission_star", stars)
+  refreshHammMarks()
+end
+local function resetMarks()
+  DELIVERED = {}
+  for _, code in pairs(DELIVERED_BY_LOC) do setMark(code, false) end
+  for _, c in ipairs(GOAL_MARK_CODES) do setMark(c, false) end
+  for _, c in pairs(COIN_CODE_BY_AB) do setMark(c, false) end
+end
+local function markDelivered(id)
+  local code = DELIVERED_BY_LOC[id]
+  if code and not DELIVERED[code] then
+    DELIVERED[code] = true
+    setMark(code, true)
+  end
+end
+-- Missing toys come five to a level (one at a time, or as a "5 X" bundle).
+local TOY_MAX = 5
+
 local function onClear(slot_data)
   local ok,err = pcall(function()
     clearHints()          -- wipe stale hint glow from any previously-tracked seed
     resetItems()
+    resetMarks()
     LAST_ITEM_INDEX = -1
     resetLocations()
     applySettings(slot_data)
     TS2_CHECKED = {}
     if Archipelago.CheckedLocations then
-      for _,id in ipairs(Archipelago.CheckedLocations) do clearLoc(id); TS2_CHECKED[id] = true end
+      for _,id in ipairs(Archipelago.CheckedLocations) do clearLoc(id); TS2_CHECKED[id] = true; markDelivered(id) end
     end
     recomputeCoinCounts()
+    refreshGoalMarks()
     LEVEL_KEY = "ts2_current_level_"..tostring(Archipelago.PlayerNumber)
     Archipelago:Get({LEVEL_KEY})
     Archipelago:SetNotify({LEVEL_KEY})
@@ -748,6 +923,8 @@ local TOY_BUNDLE_TO_CODE = {
   ["5 Mice"]="mouse", ["5 Critters"]="critter",
   ["5 Passenger Tikes"]="passenger_tike", ["5 Luggage"]="luggage",
 }
+local TOY_BUNDLE_CODES = {}
+for _, c in pairs(TOY_BUNDLE_TO_CODE) do TOY_BUNDLE_CODES[c] = true end
 local function onItem(index, item_id, item_name, player)
   if index ~= nil then
     if index <= LAST_ITEM_INDEX then return end
@@ -756,7 +933,9 @@ local function onItem(index, item_id, item_name, player)
   local bcode = TOY_BUNDLE_TO_CODE[item_name]
   if bcode then
     local bo = obj(bcode)
-    if bo then bo.AcquiredCount = (bo.AcquiredCount or 0) + 5 end
+    if bo then bo.AcquiredCount = math.min(TOY_MAX, (bo.AcquiredCount or 0) + 5) end
+    paintMark(bcode)
+    refreshGoalMarks()
     return
   end
   local code = AP_ITEM_TO_CODE[item_name]
@@ -769,16 +948,22 @@ local function onItem(index, item_id, item_name, player)
     local rb = (SETTINGS and tonumber(SETTINGS.coinsanity_received_bundle_size)) or 5
     o.AcquiredCount = (o.AcquiredCount or 0) + rb
   elseif CONSUMABLE[code] then
+    local cap = TOY_BUNDLE_CODES[code] and TOY_MAX or nil
     o.AcquiredCount = (o.AcquiredCount or 0) + 1
+    if cap and o.AcquiredCount > cap then o.AcquiredCount = cap end
   else
     o.Active = true
   end
+  if MARKED[code] then paintMark(code) end
+  refreshGoalMarks()
   recomputeCoinCounts()   -- a new gadget can change how many coins are reachable
 end
 
 local function onLocation(location_id, location_name)
   TS2_CHECKED[location_id] = true
   clearLoc(location_id)
+  markDelivered(location_id)
+  refreshGoalMarks()        -- per-category mission quotas count checked locations
   recomputeCoinCounts()
 end
 local function onStorage(key, value)

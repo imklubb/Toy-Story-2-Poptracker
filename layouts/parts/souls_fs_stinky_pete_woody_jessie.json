@@ -1,0 +1,35 @@
+{
+ "ts2_souls_fs": {
+  "type": "group",
+  "header": "Final Showdown",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_stinky_pete",
+     "soul_woody",
+     "soul_jessie"
+    ]
+   ]
+  }
+ },
+ "ts2_souls_fs_tall": {
+  "type": "group",
+  "header": "Final Showdown",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_stinky_pete",
+     "soul_woody",
+     "soul_jessie"
+    ]
+   ],
+   "margin": "50,5,50,5"
+  }
+ }
+}

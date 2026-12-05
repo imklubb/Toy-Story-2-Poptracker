@@ -179,7 +179,7 @@
     "img": "images/ICONS/Missing Toys/Alien.png",
     "codes": "alien",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -188,7 +188,7 @@
     "img": "images/ICONS/Missing Toys/Chick.png",
     "codes": "chick",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -197,7 +197,7 @@
     "img": "images/ICONS/Missing Toys/Critter.png",
     "codes": "critter",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -206,7 +206,7 @@
     "img": "images/ICONS/Missing Toys/Duck.png",
     "codes": "duck",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -215,7 +215,7 @@
     "img": "images/ICONS/Missing Toys/Luggage.png",
     "codes": "luggage",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -224,7 +224,7 @@
     "img": "images/ICONS/Missing Toys/Mouse.png",
     "codes": "mouse",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -233,7 +233,7 @@
     "img": "images/ICONS/Missing Toys/Passenger Tike.png",
     "codes": "passenger_tike",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -242,7 +242,7 @@
     "img": "images/ICONS/Missing Toys/Sheep.png",
     "codes": "sheep",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -251,7 +251,7 @@
     "img": "images/ICONS/Missing Toys/Soldier.png",
     "codes": "soldier",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -260,7 +260,7 @@
     "img": "images/ICONS/Missing Toys/Worker Tike.png",
     "codes": "worker_tike",
     "min_quantity": 0,
-    "max_quantity": 999,
+    "max_quantity": 5,
     "initial_quantity": 0
   },
   {
@@ -1843,6 +1843,24 @@
         "img": "images/ICONS/Misc/Goal Needs Woody and Jessie.png",
         "codes": "set_souls_wj_both",
         "name": "Goal Needs Woody and Jessie"
+      }
+    ]
+  },
+  {
+    "name": "Souls Placement",
+    "type": "progressive",
+    "allow_disabled": false,
+    "loop": true,
+    "stages": [
+      {
+        "img": "images/ICONS/Misc/Horizontal Souls.png",
+        "codes": "set_souls_horizontal",
+        "name": "Souls Along the Bottom"
+      },
+      {
+        "img": "images/ICONS/Misc/Vertical Souls.png",
+        "codes": "set_souls_vertical",
+        "name": "Souls Down the Side"
       }
     ]
   }

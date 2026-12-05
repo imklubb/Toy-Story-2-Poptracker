@@ -23,5 +23,31 @@
     ]
    ]
   }
+ },
+ "ts2_souls_toy_tall": {
+  "type": "group",
+  "header": "Toys",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_sheep",
+     "soul_soldier",
+     "soul_worker_tike",
+     "soul_duck",
+     "soul_chick"
+    ],
+    [
+     "soul_alien",
+     "soul_mouse",
+     "soul_critter",
+     "soul_passenger_tike",
+     "soul_luggage"
+    ]
+   ],
+   "margin": "20,5,20,5"
+  }
  }
 }

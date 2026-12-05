@@ -3,5 +3,10 @@
   "type": "array",
   "orientation": "horizontal",
   "content": []
+ },
+ "ts2_souls_miniboss_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
  }
 }

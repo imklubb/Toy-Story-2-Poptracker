@@ -1,0 +1,12 @@
+{
+ "ts2_souls_fs": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_fs_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ }
+}

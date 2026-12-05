@@ -12,5 +12,20 @@
     ]
    ]
   }
+ },
+ "ts2_souls_lock_tall": {
+  "type": "group",
+  "header": "Lock",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_lock"
+    ]
+   ],
+   "margin": "80,5,80,5"
+  }
  }
 }

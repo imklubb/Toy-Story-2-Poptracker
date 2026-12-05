@@ -1,4 +1,328 @@
 {
+ "ts2_main": {
+  "type": "dock",
+  "content": [
+   {
+    "type": "array",
+    "orientation": "vertical",
+    "h_alignment": "center",
+    "dock": "bottom",
+    "content": [
+     {
+      "type": "array",
+      "orientation": "horizontal",
+      "h_alignment": "center",
+      "content": [
+       {
+        "type": "layout",
+        "key": "ts2_souls_npc"
+       },
+       {
+        "type": "layout",
+        "key": "ts2_souls_toy"
+       }
+      ]
+     },
+     {
+      "type": "array",
+      "orientation": "horizontal",
+      "h_alignment": "center",
+      "content": [
+       {
+        "type": "layout",
+        "key": "ts2_souls_enemy"
+       },
+       {
+        "type": "layout",
+        "key": "ts2_souls_lock"
+       },
+       {
+        "type": "layout",
+        "key": "ts2_souls_miniboss"
+       },
+       {
+        "type": "layout",
+        "key": "ts2_souls_boss"
+       },
+       {
+        "type": "layout",
+        "key": "ts2_souls_fs"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "type": "tabbed",
+    "tabs": [
+     {
+      "title": "Level Select",
+      "content": {
+       "type": "map",
+       "maps": [
+        "level_select"
+       ]
+      }
+     },
+     {
+      "title": "Andy's House",
+      "content": {
+       "type": "map",
+       "maps": [
+        "andys_house"
+       ]
+      }
+     },
+     {
+      "title": "Andy's Neighborhood",
+      "content": {
+       "type": "map",
+       "maps": [
+        "andys_neighborhood"
+       ]
+      }
+     },
+     {
+      "title": "Construction Yard",
+      "content": {
+       "type": "map",
+       "maps": [
+        "construction_yard"
+       ]
+      }
+     },
+     {
+      "title": "Alleys and Gullies",
+      "content": {
+       "type": "map",
+       "maps": [
+        "alleys_and_gullies"
+       ]
+      }
+     },
+     {
+      "title": "Al's Toy Barn",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_toy_barn"
+       ]
+      }
+     },
+     {
+      "title": "Al's Space Land",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_space_land"
+       ]
+      }
+     },
+     {
+      "title": "Elevator Hop",
+      "content": {
+       "type": "map",
+       "maps": [
+        "elevator_hop"
+       ]
+      }
+     },
+     {
+      "title": "Al's Penthouse",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_penthouse"
+       ]
+      }
+     },
+     {
+      "title": "Airport Infiltration",
+      "content": {
+       "type": "map",
+       "maps": [
+        "airport_infiltration"
+       ]
+      }
+     },
+     {
+      "title": "Tarmac Trouble",
+      "content": {
+       "type": "map",
+       "maps": [
+        "tarmac_trouble"
+       ]
+      }
+     },
+     {
+      "title": "Bosses",
+      "content": {
+       "type": "map",
+       "maps": [
+        "bosses"
+       ]
+      }
+     }
+    ],
+    "dock": "top"
+   }
+  ]
+ },
+ "ts2_main_wide": {
+  "type": "dock",
+  "content": [
+   {
+    "type": "array",
+    "orientation": "horizontal",
+    "h_alignment": "center",
+    "dock": "bottom",
+    "content": [
+     {
+      "type": "layout",
+      "key": "ts2_souls_npc"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_toy"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_enemy"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_lock"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_miniboss"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_boss"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_fs"
+     }
+    ]
+   },
+   {
+    "type": "tabbed",
+    "tabs": [
+     {
+      "title": "Level Select",
+      "content": {
+       "type": "map",
+       "maps": [
+        "level_select"
+       ]
+      }
+     },
+     {
+      "title": "Andy's House",
+      "content": {
+       "type": "map",
+       "maps": [
+        "andys_house"
+       ]
+      }
+     },
+     {
+      "title": "Andy's Neighborhood",
+      "content": {
+       "type": "map",
+       "maps": [
+        "andys_neighborhood"
+       ]
+      }
+     },
+     {
+      "title": "Construction Yard",
+      "content": {
+       "type": "map",
+       "maps": [
+        "construction_yard"
+       ]
+      }
+     },
+     {
+      "title": "Alleys and Gullies",
+      "content": {
+       "type": "map",
+       "maps": [
+        "alleys_and_gullies"
+       ]
+      }
+     },
+     {
+      "title": "Al's Toy Barn",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_toy_barn"
+       ]
+      }
+     },
+     {
+      "title": "Al's Space Land",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_space_land"
+       ]
+      }
+     },
+     {
+      "title": "Elevator Hop",
+      "content": {
+       "type": "map",
+       "maps": [
+        "elevator_hop"
+       ]
+      }
+     },
+     {
+      "title": "Al's Penthouse",
+      "content": {
+       "type": "map",
+       "maps": [
+        "als_penthouse"
+       ]
+      }
+     },
+     {
+      "title": "Airport Infiltration",
+      "content": {
+       "type": "map",
+       "maps": [
+        "airport_infiltration"
+       ]
+      }
+     },
+     {
+      "title": "Tarmac Trouble",
+      "content": {
+       "type": "map",
+       "maps": [
+        "tarmac_trouble"
+       ]
+      }
+     },
+     {
+      "title": "Bosses",
+      "content": {
+       "type": "map",
+       "maps": [
+        "bosses"
+       ]
+      }
+     }
+    ],
+    "dock": "top"
+   }
+  ]
+ },
  "tracker_default": {
   "type": "dock",
   "content": [
@@ -23,7 +347,8 @@
          "mission_star",
          "battery_capacity"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -98,7 +423,8 @@
          "gadget_als_toy_barn_hover_boots",
          "gadget_airport_infiltration_hover_boots"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -113,169 +439,8 @@
     "dock": "left"
    },
    {
-    "type": "dock",
-    "content": [
-     {
-      "type": "array",
-      "orientation": "vertical",
-      "h_alignment": "center",
-      "dock": "bottom",
-      "content": [
-       {
-        "type": "array",
-        "orientation": "horizontal",
-        "h_alignment": "center",
-        "content": [
-         {
-          "type": "layout",
-          "key": "ts2_souls_npc"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_toy"
-         }
-        ]
-       },
-       {
-        "type": "array",
-        "orientation": "horizontal",
-        "h_alignment": "center",
-        "content": [
-         {
-          "type": "layout",
-          "key": "ts2_souls_enemy"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_lock"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_miniboss"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_boss"
-         }
-        ]
-       }
-      ]
-     },
-     {
-      "type": "tabbed",
-      "tabs": [
-       {
-        "title": "Level Select",
-        "content": {
-         "type": "map",
-         "maps": [
-          "level_select"
-         ]
-        }
-       },
-       {
-        "title": "Andy's House",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_house"
-         ]
-        }
-       },
-       {
-        "title": "Andy's Neighborhood",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_neighborhood"
-         ]
-        }
-       },
-       {
-        "title": "Construction Yard",
-        "content": {
-         "type": "map",
-         "maps": [
-          "construction_yard"
-         ]
-        }
-       },
-       {
-        "title": "Alleys and Gullies",
-        "content": {
-         "type": "map",
-         "maps": [
-          "alleys_and_gullies"
-         ]
-        }
-       },
-       {
-        "title": "Al's Toy Barn",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_toy_barn"
-         ]
-        }
-       },
-       {
-        "title": "Al's Space Land",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_space_land"
-         ]
-        }
-       },
-       {
-        "title": "Elevator Hop",
-        "content": {
-         "type": "map",
-         "maps": [
-          "elevator_hop"
-         ]
-        }
-       },
-       {
-        "title": "Al's Penthouse",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_penthouse"
-         ]
-        }
-       },
-       {
-        "title": "Airport Infiltration",
-        "content": {
-         "type": "map",
-         "maps": [
-          "airport_infiltration"
-         ]
-        }
-       },
-       {
-        "title": "Tarmac Trouble",
-        "content": {
-         "type": "map",
-         "maps": [
-          "tarmac_trouble"
-         ]
-        }
-       },
-       {
-        "title": "Bosses",
-        "content": {
-         "type": "map",
-         "maps": [
-          "bosses"
-         ]
-        }
-       }
-      ],
-      "dock": "top"
-     }
-    ]
+    "type": "layout",
+    "key": "ts2_main"
    }
   ]
  },
@@ -439,7 +604,8 @@
      "item_margin": "2,2",
      "rows": [
       [
-       "set_autotab"
+       "set_autotab",
+       "set_souls_horizontal"
       ]
      ]
     }
@@ -483,10 +649,16 @@
      "unlock_tarmac_trouble",
      "unlock_final_showdown"
     ]
-   ]
+   ],
+   "margin": "41,5,41,5"
   }
  },
  "ts2_souls_npc": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_npc_tall": {
   "type": "array",
   "orientation": "horizontal",
   "content": []
@@ -496,7 +668,17 @@
   "orientation": "horizontal",
   "content": []
  },
+ "ts2_souls_toy_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
  "ts2_souls_enemy": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_enemy_tall": {
   "type": "array",
   "orientation": "horizontal",
   "content": []
@@ -506,12 +688,37 @@
   "orientation": "horizontal",
   "content": []
  },
+ "ts2_souls_lock_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
  "ts2_souls_miniboss": {
   "type": "array",
   "orientation": "horizontal",
   "content": []
  },
+ "ts2_souls_miniboss_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
  "ts2_souls_boss": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_boss_tall": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_fs": {
+  "type": "array",
+  "orientation": "horizontal",
+  "content": []
+ },
+ "ts2_souls_fs_tall": {
   "type": "array",
   "orientation": "horizontal",
   "content": []
@@ -545,7 +752,8 @@
          "mission_star",
          "battery_capacity"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -620,7 +828,8 @@
          "gadget_als_toy_barn_hover_boots",
          "gadget_airport_infiltration_hover_boots"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -635,155 +844,8 @@
     "dock": "left"
    },
    {
-    "type": "dock",
-    "content": [
-     {
-      "type": "array",
-      "orientation": "horizontal",
-      "h_alignment": "center",
-      "dock": "bottom",
-      "content": [
-       {
-        "type": "layout",
-        "key": "ts2_souls_npc"
-       },
-       {
-        "type": "layout",
-        "key": "ts2_souls_toy"
-       },
-       {
-        "type": "layout",
-        "key": "ts2_souls_enemy"
-       },
-       {
-        "type": "layout",
-        "key": "ts2_souls_lock"
-       },
-       {
-        "type": "layout",
-        "key": "ts2_souls_miniboss"
-       },
-       {
-        "type": "layout",
-        "key": "ts2_souls_boss"
-       }
-      ]
-     },
-     {
-      "type": "tabbed",
-      "tabs": [
-       {
-        "title": "Level Select",
-        "content": {
-         "type": "map",
-         "maps": [
-          "level_select"
-         ]
-        }
-       },
-       {
-        "title": "Andy's House",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_house"
-         ]
-        }
-       },
-       {
-        "title": "Andy's Neighborhood",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_neighborhood"
-         ]
-        }
-       },
-       {
-        "title": "Construction Yard",
-        "content": {
-         "type": "map",
-         "maps": [
-          "construction_yard"
-         ]
-        }
-       },
-       {
-        "title": "Alleys and Gullies",
-        "content": {
-         "type": "map",
-         "maps": [
-          "alleys_and_gullies"
-         ]
-        }
-       },
-       {
-        "title": "Al's Toy Barn",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_toy_barn"
-         ]
-        }
-       },
-       {
-        "title": "Al's Space Land",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_space_land"
-         ]
-        }
-       },
-       {
-        "title": "Elevator Hop",
-        "content": {
-         "type": "map",
-         "maps": [
-          "elevator_hop"
-         ]
-        }
-       },
-       {
-        "title": "Al's Penthouse",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_penthouse"
-         ]
-        }
-       },
-       {
-        "title": "Airport Infiltration",
-        "content": {
-         "type": "map",
-         "maps": [
-          "airport_infiltration"
-         ]
-        }
-       },
-       {
-        "title": "Tarmac Trouble",
-        "content": {
-         "type": "map",
-         "maps": [
-          "tarmac_trouble"
-         ]
-        }
-       },
-       {
-        "title": "Bosses",
-        "content": {
-         "type": "map",
-         "maps": [
-          "bosses"
-         ]
-        }
-       }
-      ],
-      "dock": "top"
-     }
-    ]
+    "type": "layout",
+    "key": "ts2_main_wide"
    }
   ]
  },
@@ -811,7 +873,8 @@
          "mission_star",
          "battery_capacity"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -886,7 +949,8 @@
          "gadget_als_toy_barn_hover_boots",
          "gadget_airport_infiltration_hover_boots"
         ]
-       ]
+       ],
+       "margin": "23,5,23,5"
       }
      },
      {
@@ -901,167 +965,159 @@
     "dock": "left"
    },
    {
-    "type": "dock",
+    "type": "layout",
+    "key": "ts2_main"
+   }
+  ]
+ },
+ "tracker_broadcast": {
+  "type": "array",
+  "orientation": "horizontal",
+  "v_alignment": "top",
+  "content": [
+   {
+    "type": "array",
+    "orientation": "vertical",
     "content": [
      {
-      "type": "array",
-      "orientation": "vertical",
-      "h_alignment": "center",
-      "dock": "bottom",
-      "content": [
-       {
-        "type": "array",
-        "orientation": "horizontal",
-        "h_alignment": "center",
-        "content": [
-         {
-          "type": "layout",
-          "key": "ts2_souls_npc"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_toy"
-         }
-        ]
-       },
-       {
-        "type": "array",
-        "orientation": "horizontal",
-        "h_alignment": "center",
-        "content": [
-         {
-          "type": "layout",
-          "key": "ts2_souls_enemy"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_lock"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_miniboss"
-         },
-         {
-          "type": "layout",
-          "key": "ts2_souls_boss"
-         }
-        ]
-       }
-      ]
+      "type": "layout",
+      "key": "ts2_movement"
      },
      {
-      "type": "tabbed",
-      "tabs": [
-       {
-        "title": "Level Select",
-        "content": {
-         "type": "map",
-         "maps": [
-          "level_select"
-         ]
-        }
-       },
-       {
-        "title": "Andy's House",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_house"
-         ]
-        }
-       },
-       {
-        "title": "Andy's Neighborhood",
-        "content": {
-         "type": "map",
-         "maps": [
-          "andys_neighborhood"
-         ]
-        }
-       },
-       {
-        "title": "Construction Yard",
-        "content": {
-         "type": "map",
-         "maps": [
-          "construction_yard"
-         ]
-        }
-       },
-       {
-        "title": "Alleys and Gullies",
-        "content": {
-         "type": "map",
-         "maps": [
-          "alleys_and_gullies"
-         ]
-        }
-       },
-       {
-        "title": "Al's Toy Barn",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_toy_barn"
-         ]
-        }
-       },
-       {
-        "title": "Al's Space Land",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_space_land"
-         ]
-        }
-       },
-       {
-        "title": "Elevator Hop",
-        "content": {
-         "type": "map",
-         "maps": [
-          "elevator_hop"
-         ]
-        }
-       },
-       {
-        "title": "Al's Penthouse",
-        "content": {
-         "type": "map",
-         "maps": [
-          "als_penthouse"
-         ]
-        }
-       },
-       {
-        "title": "Airport Infiltration",
-        "content": {
-         "type": "map",
-         "maps": [
-          "airport_infiltration"
-         ]
-        }
-       },
-       {
-        "title": "Tarmac Trouble",
-        "content": {
-         "type": "map",
-         "maps": [
-          "tarmac_trouble"
-         ]
-        }
-       },
-       {
-        "title": "Bosses",
-        "content": {
-         "type": "map",
-         "maps": [
-          "bosses"
-         ]
-        }
-       }
-      ],
-      "dock": "top"
+      "type": "group",
+      "header": "Collectables",
+      "content": {
+       "type": "itemgrid",
+       "item_margin": "2,2",
+       "rows": [
+        [
+         "pizza_planet_token",
+         "final_showdown_ticket",
+         "mission_star",
+         "battery_capacity"
+        ]
+       ],
+       "margin": "23,5,23,5"
+      }
+     },
+     {
+      "type": "group",
+      "header": "Potato Head Parts",
+      "content": {
+       "type": "itemgrid",
+       "item_margin": "2,2",
+       "rows": [
+        [
+         "missing_ear",
+         "missing_eye",
+         "missing_arm",
+         "missing_foot",
+         "missing_mouth"
+        ]
+       ]
+      }
+     },
+     {
+      "type": "group",
+      "header": "Missing Toys",
+      "content": {
+       "type": "itemgrid",
+       "item_margin": "2,2",
+       "rows": [
+        [
+         "sheep",
+         "soldier",
+         "worker_tike",
+         "duck",
+         "chick"
+        ],
+        [
+         "alien",
+         "mouse",
+         "critter",
+         "passenger_tike",
+         "luggage"
+        ]
+       ]
+      }
+     },
+     {
+      "type": "group",
+      "header": "Gadgets",
+      "content": {
+       "type": "itemgrid",
+       "item_margin": "2,2",
+       "rows": [
+        [
+         "gadget_andys_neighborhood_rocket_boots",
+         "gadget_alleys_and_gullies_rocket_boots",
+         "gadget_als_toy_barn_rocket_boots",
+         "gadget_tarmac_trouble_rocket_boots"
+        ],
+        [
+         "gadget_andys_house_cosmic_shield",
+         "gadget_als_space_land_cosmic_shield",
+         "gadget_als_penthouse_cosmic_shield"
+        ],
+        [
+         "gadget_construction_yard_disc_launcher",
+         "gadget_alleys_and_gullies_disc_launcher",
+         "gadget_als_toy_barn_disc_launcher"
+        ],
+        [
+         "gadget_alleys_and_gullies_grappling_hook",
+         "gadget_elevator_hop_grappling_hook"
+        ],
+        [
+         "gadget_als_toy_barn_hover_boots",
+         "gadget_airport_infiltration_hover_boots"
+        ]
+       ],
+       "margin": "23,5,23,5"
+      }
+     },
+     {
+      "type": "layout",
+      "key": "ts2_coins"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_unlocks"
+     }
+    ]
+   },
+   {
+    "type": "array",
+    "orientation": "vertical",
+    "v_alignment": "top",
+    "content": [
+     {
+      "type": "layout",
+      "key": "ts2_souls_npc_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_toy_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_enemy_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_lock_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_miniboss_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_boss_tall"
+     },
+     {
+      "type": "layout",
+      "key": "ts2_souls_fs_tall"
      }
     ]
    }

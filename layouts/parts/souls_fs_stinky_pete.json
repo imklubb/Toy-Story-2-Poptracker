@@ -1,0 +1,31 @@
+{
+ "ts2_souls_fs": {
+  "type": "group",
+  "header": "Final Showdown",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_stinky_pete"
+    ]
+   ]
+  }
+ },
+ "ts2_souls_fs_tall": {
+  "type": "group",
+  "header": "Final Showdown",
+  "content": {
+   "type": "itemgrid",
+   "item_margin": "1,1",
+   "item_size": 28,
+   "rows": [
+    [
+     "soul_stinky_pete"
+    ]
+   ],
+   "margin": "80,5,80,5"
+  }
+ }
+}

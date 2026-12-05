@@ -8497,7 +8497,9 @@
           "unlock_alleys_and_gullies,$skips_easy_or_hard,double_jump,ledge_grab,rope_sliding,stomp",
           "$gating_ok|alleys_and_gullies,$skips_easy_or_hard,double_jump,ledge_grab,rope_sliding,stomp",
           "unlock_alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding",
-          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding"
+          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding",
+          "unlock_alleys_and_gullies,$skips_hard,double_jump,pole_climb,rope_sliding,stomp",
+          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,pole_climb,rope_sliding,stomp"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -11761,8 +11763,6 @@
           "$gating_ok|als_toy_barn,double_jump,gadget_als_toy_barn_rocket_boots,stomp",
           "unlock_als_toy_barn,double_jump,pole_vault,rope_sliding",
           "$gating_ok|als_toy_barn,double_jump,pole_vault,rope_sliding",
-          "unlock_als_toy_barn,ledge_grab,pole_vault,rope_sliding",
-          "$gating_ok|als_toy_barn,ledge_grab,pole_vault,rope_sliding",
           "unlock_als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault",
           "$gating_ok|als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault",
           "unlock_als_toy_barn,$skips_hard,double_jump,ledge_grab,stomp",
@@ -18435,6 +18435,8 @@
           "$gating_ok|als_penthouse,$hamm50|7|coin_als_penthouse,double_jump,laser,$soul|soul_hamm,$soul|soul_lock",
           "unlock_als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,spin,$soul|soul_hamm,$soul|soul_lock",
           "$gating_ok|als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,spin,$soul|soul_hamm,$soul|soul_lock",
+          "unlock_als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,laser,$soul|soul_hamm,$soul|soul_lock",
+          "$gating_ok|als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,laser,$soul|soul_hamm,$soul|soul_lock",
           "unlock_als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,double_jump,ledge_grab,stomp,$soul|soul_hamm,$soul|soul_lock",
           "$gating_ok|als_penthouse,$skips_easy_or_hard,$hamm50|7|coin_als_penthouse,double_jump,ledge_grab,stomp,$soul|soul_hamm,$soul|soul_lock"
         ],
@@ -18568,6 +18570,8 @@
           "$gating_ok|als_penthouse,laser,visor,$soul|soul_lock",
           "unlock_als_penthouse,$skips_easy_or_hard,spin,$soul|soul_lock",
           "$gating_ok|als_penthouse,$skips_easy_or_hard,spin,$soul|soul_lock",
+          "unlock_als_penthouse,$skips_easy_or_hard,laser,$soul|soul_lock",
+          "$gating_ok|als_penthouse,$skips_easy_or_hard,laser,$soul|soul_lock",
           "unlock_als_penthouse,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_lock",
           "$gating_ok|als_penthouse,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_lock"
         ],
@@ -41604,7 +41608,9 @@
           "unlock_alleys_and_gullies,$skips_easy_or_hard,double_jump,ledge_grab,rope_sliding,stomp",
           "$gating_ok|alleys_and_gullies,$skips_easy_or_hard,double_jump,ledge_grab,rope_sliding,stomp",
           "unlock_alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding",
-          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding"
+          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,ledge_grab,rope_sliding",
+          "unlock_alleys_and_gullies,$skips_hard,double_jump,pole_climb,rope_sliding,stomp",
+          "$gating_ok|alleys_and_gullies,$skips_hard,double_jump,pole_climb,rope_sliding,stomp"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Mission Star.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Mission Star.png",
