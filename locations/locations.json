@@ -145,7 +145,9 @@
           "unlock_andys_house,pole_climb,sheep:5,$soul|soul_bo_peep",
           "$gating_ok|andys_house,pole_climb,sheep:5,$soul|soul_bo_peep",
           "unlock_andys_house,double_jump,ledge_grab,sheep:5,$soul|soul_bo_peep",
-          "$gating_ok|andys_house,double_jump,ledge_grab,sheep:5,$soul|soul_bo_peep"
+          "$gating_ok|andys_house,double_jump,ledge_grab,sheep:5,$soul|soul_bo_peep",
+          "unlock_andys_house,$skips_insane,sheep:5,$soul|soul_bo_peep",
+          "$gating_ok|andys_house,$skips_insane,sheep:5,$soul|soul_bo_peep"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -203,6 +205,8 @@
           "$gating_ok|andys_house,double_jump,ledge_grab,pole_climb,push",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,ledge_grab,push",
           "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,ledge_grab,push",
+          "unlock_andys_house,$skips_hard,double_jump,ledge_grab,pole_climb",
+          "$gating_ok|andys_house,$skips_hard,double_jump,ledge_grab,pole_climb",
           "unlock_andys_house,$skips_insane,double_jump,ledge_grab",
           "$gating_ok|andys_house,$skips_insane,double_jump,ledge_grab"
         ],
@@ -269,7 +273,11 @@
           "unlock_andys_house,double_jump,ledge_grab,push,$soul|soul_sheep",
           "$gating_ok|andys_house,double_jump,ledge_grab,push,$soul|soul_sheep",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,pole_climb,push,$soul|soul_sheep",
-          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,push,$soul|soul_sheep"
+          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,push,$soul|soul_sheep",
+          "unlock_andys_house,$skips_hard,double_jump,ledge_grab,$soul|soul_sheep",
+          "$gating_ok|andys_house,$skips_hard,double_jump,ledge_grab,$soul|soul_sheep",
+          "unlock_andys_house,$skips_insane,double_jump,$soul|soul_sheep",
+          "$gating_ok|andys_house,$skips_insane,double_jump,$soul|soul_sheep"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Sheep.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Sheep.png"
@@ -278,14 +286,14 @@
         "name": "Sheep (Attic)",
         "item_count": 1,
         "access_rules": [
-          "unlock_andys_house,double_jump,ledge_grab,pole_climb,push,$soul|soul_sheep",
-          "$gating_ok|andys_house,double_jump,ledge_grab,pole_climb,push,$soul|soul_sheep",
-          "unlock_andys_house,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep",
-          "$gating_ok|andys_house,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep",
+          "unlock_andys_house,double_jump,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep",
+          "$gating_ok|andys_house,double_jump,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,ledge_grab,pole_climb,$soul|soul_sheep",
           "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,ledge_grab,pole_climb,$soul|soul_sheep",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault,$soul|soul_sheep",
-          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault,$soul|soul_sheep"
+          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault,$soul|soul_sheep",
+          "unlock_andys_house,$skips_hard,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep",
+          "$gating_ok|andys_house,$skips_hard,ledge_grab,pole_climb,pole_vault,push,$soul|soul_sheep"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Sheep.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Sheep.png"
@@ -455,14 +463,14 @@
         "name": "Battery (Attic)",
         "item_count": 1,
         "access_rules": [
-          "unlock_andys_house,double_jump,ledge_grab,pole_climb,push",
-          "$gating_ok|andys_house,double_jump,ledge_grab,pole_climb,push",
-          "unlock_andys_house,ledge_grab,pole_climb,pole_vault,push",
-          "$gating_ok|andys_house,ledge_grab,pole_climb,pole_vault,push",
+          "unlock_andys_house,double_jump,ledge_grab,pole_climb,pole_vault,push",
+          "$gating_ok|andys_house,double_jump,ledge_grab,pole_climb,pole_vault,push",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,ledge_grab,pole_climb",
           "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,ledge_grab,pole_climb",
           "unlock_andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault",
-          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault"
+          "$gating_ok|andys_house,$skips_easy_or_hard,double_jump,pole_climb,pole_vault",
+          "unlock_andys_house,$skips_hard,ledge_grab,pole_climb,pole_vault,push",
+          "$gating_ok|andys_house,$skips_hard,ledge_grab,pole_climb,pole_vault,push"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -3328,10 +3336,8 @@
           "$gating_ok|andys_neighborhood,$skips_easy_or_hard,double_jump,ledge_grab,rope_sliding,$soul|soul_soldier",
           "unlock_andys_neighborhood,$skips_hard,double_jump,rope_sliding,$soul|soul_soldier",
           "$gating_ok|andys_neighborhood,$skips_hard,double_jump,rope_sliding,$soul|soul_soldier",
-          "unlock_andys_neighborhood,$skips_insane,double_jump,ledge_grab,$soul|soul_soldier",
-          "$gating_ok|andys_neighborhood,$skips_insane,double_jump,ledge_grab,$soul|soul_soldier",
-          "unlock_andys_neighborhood,$skips_insane,double_jump,pole_climb,$soul|soul_soldier",
-          "$gating_ok|andys_neighborhood,$skips_insane,double_jump,pole_climb,$soul|soul_soldier"
+          "unlock_andys_neighborhood,$skips_insane,double_jump,$soul|soul_soldier",
+          "$gating_ok|andys_neighborhood,$skips_insane,double_jump,$soul|soul_soldier"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Soldier.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Soldier.png"
@@ -6226,7 +6232,9 @@
           "unlock_construction_yard,double_jump,ledge_grab,pole_climb,push,stomp",
           "$gating_ok|construction_yard,double_jump,ledge_grab,pole_climb,push,stomp",
           "unlock_construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,push,stomp",
-          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,push,stomp"
+          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,push,stomp",
+          "unlock_construction_yard,$skips_insane,double_jump,push,stomp",
+          "$gating_ok|construction_yard,$skips_insane,double_jump,push,stomp"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -6238,7 +6246,9 @@
           "unlock_construction_yard,double_jump,ledge_grab,pole_climb,$soul|soul_worker_tike",
           "$gating_ok|construction_yard,double_jump,ledge_grab,pole_climb,$soul|soul_worker_tike",
           "unlock_construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,$soul|soul_worker_tike",
-          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,$soul|soul_worker_tike"
+          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab,$soul|soul_worker_tike",
+          "unlock_construction_yard,$skips_insane,double_jump,$soul|soul_worker_tike",
+          "$gating_ok|construction_yard,$skips_insane,double_jump,$soul|soul_worker_tike"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Worker Tike.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Worker Tike.png"
@@ -6250,7 +6260,9 @@
           "unlock_construction_yard,double_jump,ledge_grab,pole_climb",
           "$gating_ok|construction_yard,double_jump,ledge_grab,pole_climb",
           "unlock_construction_yard,$skips_easy_or_hard,double_jump,ledge_grab",
-          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab"
+          "$gating_ok|construction_yard,$skips_easy_or_hard,double_jump,ledge_grab",
+          "unlock_construction_yard,$skips_insane,double_jump",
+          "$gating_ok|construction_yard,$skips_insane,double_jump"
         ],
         "visibility_rules": [
           "set_hintblocksanity"
@@ -11561,7 +11573,9 @@
           "unlock_als_toy_barn,$skips_hard,double_jump,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
           "$gating_ok|als_toy_barn,$skips_hard,double_jump,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
           "unlock_als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
-          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick"
+          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
+          "unlock_als_toy_barn,$skips_insane,double_jump,$soul|soul_papa_chicken,$soul|soul_chick",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump,$soul|soul_papa_chicken,$soul|soul_chick"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -11579,7 +11593,9 @@
           "unlock_als_toy_barn,$skips_hard,double_jump,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
           "$gating_ok|als_toy_barn,$skips_hard,double_jump,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
           "unlock_als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
-          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick"
+          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,rope_sliding,$soul|soul_papa_chicken,$soul|soul_chick",
+          "unlock_als_toy_barn,$skips_insane,double_jump,$soul|soul_papa_chicken,$soul|soul_chick",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump,$soul|soul_papa_chicken,$soul|soul_chick"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Chick.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Chick.png"
@@ -11645,7 +11661,9 @@
           "unlock_als_toy_barn,$skips_easy_or_hard,double_jump,gadget_als_toy_barn_rocket_boots,$soul|soul_chick",
           "$gating_ok|als_toy_barn,$skips_easy_or_hard,double_jump,gadget_als_toy_barn_rocket_boots,$soul|soul_chick",
           "unlock_als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_chick",
-          "$gating_ok|als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_chick"
+          "$gating_ok|als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_chick",
+          "unlock_als_toy_barn,$skips_hard,double_jump,stomp,$soul|soul_chick",
+          "$gating_ok|als_toy_barn,$skips_hard,double_jump,stomp,$soul|soul_chick"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Chick.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Chick.png"
@@ -11657,7 +11675,9 @@
           "unlock_als_toy_barn,double_jump,gadget_als_toy_barn_hover_boots,$soul|soul_chick",
           "$gating_ok|als_toy_barn,double_jump,gadget_als_toy_barn_hover_boots,$soul|soul_chick",
           "unlock_als_toy_barn,$skips_easy_or_hard,gadget_als_toy_barn_hover_boots,ledge_grab,$soul|soul_chick",
-          "$gating_ok|als_toy_barn,$skips_easy_or_hard,gadget_als_toy_barn_hover_boots,ledge_grab,$soul|soul_chick"
+          "$gating_ok|als_toy_barn,$skips_easy_or_hard,gadget_als_toy_barn_hover_boots,ledge_grab,$soul|soul_chick",
+          "unlock_als_toy_barn,$skips_insane,double_jump,ledge_grab,$soul|soul_chick",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump,ledge_grab,$soul|soul_chick"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Chick.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Chick.png"
@@ -11709,7 +11729,9 @@
           "unlock_als_toy_barn,double_jump,ledge_grab,push,$soul|soul_chick",
           "$gating_ok|als_toy_barn,double_jump,ledge_grab,push,$soul|soul_chick",
           "unlock_als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots,$soul|soul_chick",
-          "$gating_ok|als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots,$soul|soul_chick"
+          "$gating_ok|als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots,$soul|soul_chick",
+          "unlock_als_toy_barn,$skips_insane,double_jump,ledge_grab,$soul|soul_chick",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump,ledge_grab,$soul|soul_chick"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Chick.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Chick.png"
@@ -11768,7 +11790,9 @@
           "unlock_als_toy_barn,$skips_hard,double_jump,ledge_grab,stomp",
           "$gating_ok|als_toy_barn,$skips_hard,double_jump,ledge_grab,stomp",
           "unlock_als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,pole_vault,rope_sliding",
-          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,pole_vault,rope_sliding"
+          "$gating_ok|als_toy_barn,$skips_hard,gadget_als_toy_barn_hover_boots,ledge_grab,pole_vault,rope_sliding",
+          "unlock_als_toy_barn,$skips_insane,double_jump",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -11783,7 +11807,9 @@
           "unlock_als_toy_barn,double_jump,ledge_grab,push",
           "$gating_ok|als_toy_barn,double_jump,ledge_grab,push",
           "unlock_als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots",
-          "$gating_ok|als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots"
+          "$gating_ok|als_toy_barn,$skips_hard,double_jump,gadget_als_toy_barn_rocket_boots",
+          "unlock_als_toy_barn,$skips_insane,double_jump,ledge_grab",
+          "$gating_ok|als_toy_barn,$skips_insane,double_jump,ledge_grab"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -11845,6 +11871,8 @@
           "$gating_ok|als_toy_barn,double_jump,ledge_grab,push,$rexspot|als_toy_barn|4,$soul|soul_rex",
           "unlock_als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,$rexspot|als_toy_barn|4,$soul|soul_rex",
           "$gating_ok|als_toy_barn,$skips_easy_or_hard,double_jump,ledge_grab,$rexspot|als_toy_barn|4,$soul|soul_rex",
+          "unlock_als_toy_barn,$skips_hard,double_jump,$rexspot|als_toy_barn|4,$soul|soul_rex",
+          "$gating_ok|als_toy_barn,$skips_hard,double_jump,$rexspot|als_toy_barn|4,$soul|soul_rex",
           "unlock_als_toy_barn,double_jump,ledge_grab,pole_climb,$rexspot|als_toy_barn|5,$soul|soul_rex",
           "$gating_ok|als_toy_barn,double_jump,ledge_grab,pole_climb,$rexspot|als_toy_barn|5,$soul|soul_rex",
           "unlock_als_toy_barn,gadget_als_toy_barn_hover_boots,ledge_grab,pole_climb,$rexspot|als_toy_barn|5,$soul|soul_rex",
@@ -16467,7 +16495,9 @@
           "unlock_elevator_hop,double_jump,ledge_grab,pole_vault,$hamm50|6|coin_elevator_hop,$soul|soul_hamm",
           "$gating_ok|elevator_hop,double_jump,ledge_grab,pole_vault,$hamm50|6|coin_elevator_hop,$soul|soul_hamm",
           "unlock_elevator_hop,$skips_easy_or_hard,double_jump,pole_vault,$hamm50|6|coin_elevator_hop,$soul|soul_hamm",
-          "$gating_ok|elevator_hop,$skips_easy_or_hard,double_jump,pole_vault,$hamm50|6|coin_elevator_hop,$soul|soul_hamm"
+          "$gating_ok|elevator_hop,$skips_easy_or_hard,double_jump,pole_vault,$hamm50|6|coin_elevator_hop,$soul|soul_hamm",
+          "unlock_elevator_hop,$skips_hard,double_jump,$hamm50|6|coin_elevator_hop,$soul|soul_hamm",
+          "$gating_ok|elevator_hop,$skips_hard,double_jump,$hamm50|6|coin_elevator_hop,$soul|soul_hamm"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png",
@@ -16613,10 +16643,10 @@
         "access_rules": [
           "unlock_elevator_hop,double_jump,ledge_grab,pole_vault,rope_sliding,$soul|soul_mouse",
           "$gating_ok|elevator_hop,double_jump,ledge_grab,pole_vault,rope_sliding,$soul|soul_mouse",
-          "unlock_elevator_hop,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault,$soul|soul_mouse",
-          "$gating_ok|elevator_hop,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault,$soul|soul_mouse",
-          "unlock_elevator_hop,$skips_insane,double_jump,pole_vault,$soul|soul_mouse",
-          "$gating_ok|elevator_hop,$skips_insane,double_jump,pole_vault,$soul|soul_mouse"
+          "unlock_elevator_hop,$skips_hard,double_jump,ledge_grab,$soul|soul_mouse",
+          "$gating_ok|elevator_hop,$skips_hard,double_jump,ledge_grab,$soul|soul_mouse",
+          "unlock_elevator_hop,$skips_insane,double_jump,$soul|soul_mouse",
+          "$gating_ok|elevator_hop,$skips_insane,double_jump,$soul|soul_mouse"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Mouse.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Mouse.png"
@@ -16627,10 +16657,10 @@
         "access_rules": [
           "unlock_elevator_hop,double_jump,ledge_grab,pole_vault,rope_sliding",
           "$gating_ok|elevator_hop,double_jump,ledge_grab,pole_vault,rope_sliding",
-          "unlock_elevator_hop,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault",
-          "$gating_ok|elevator_hop,$skips_easy_or_hard,double_jump,ledge_grab,pole_vault",
-          "unlock_elevator_hop,$skips_insane,double_jump,pole_vault",
-          "$gating_ok|elevator_hop,$skips_insane,double_jump,pole_vault"
+          "unlock_elevator_hop,$skips_hard,double_jump,ledge_grab",
+          "$gating_ok|elevator_hop,$skips_hard,double_jump,ledge_grab",
+          "unlock_elevator_hop,$skips_insane,double_jump",
+          "$gating_ok|elevator_hop,$skips_insane,double_jump"
         ],
         "chest_unopened_img": "images/ICONS/Missing Parts/Missing Foot.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Parts/Missing Foot.png"
@@ -18672,7 +18702,13 @@
           "unlock_als_penthouse,double_jump,ledge_grab,push,stomp,$soul|soul_gunslinger",
           "$gating_ok|als_penthouse,double_jump,ledge_grab,push,stomp,$soul|soul_gunslinger",
           "unlock_als_penthouse,double_jump,laser,ledge_grab,push,$soul|soul_gunslinger",
-          "$gating_ok|als_penthouse,double_jump,laser,ledge_grab,push,$soul|soul_gunslinger"
+          "$gating_ok|als_penthouse,double_jump,laser,ledge_grab,push,$soul|soul_gunslinger",
+          "unlock_als_penthouse,$skips_hard,double_jump,laser,ledge_grab,$soul|soul_gunslinger",
+          "$gating_ok|als_penthouse,$skips_hard,double_jump,laser,ledge_grab,$soul|soul_gunslinger",
+          "unlock_als_penthouse,$skips_hard,double_jump,ledge_grab,spin,$soul|soul_gunslinger",
+          "$gating_ok|als_penthouse,$skips_hard,double_jump,ledge_grab,spin,$soul|soul_gunslinger",
+          "unlock_als_penthouse,$skips_hard,double_jump,ledge_grab,stomp,$soul|soul_gunslinger",
+          "$gating_ok|als_penthouse,$skips_hard,double_jump,ledge_grab,stomp,$soul|soul_gunslinger"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -18708,7 +18744,11 @@
           "unlock_als_penthouse,double_jump,laser,ledge_grab,stomp,$soul|soul_critter,$soul|soul_lock",
           "$gating_ok|als_penthouse,double_jump,laser,ledge_grab,stomp,$soul|soul_critter,$soul|soul_lock",
           "unlock_als_penthouse,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_critter,$soul|soul_lock",
-          "$gating_ok|als_penthouse,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_critter,$soul|soul_lock"
+          "$gating_ok|als_penthouse,$skips_easy_or_hard,double_jump,ledge_grab,stomp,$soul|soul_critter,$soul|soul_lock",
+          "unlock_als_penthouse,$skips_insane,double_jump,laser,ledge_grab,$soul|soul_critter,$soul|soul_lock",
+          "$gating_ok|als_penthouse,$skips_insane,double_jump,laser,ledge_grab,$soul|soul_critter,$soul|soul_lock",
+          "unlock_als_penthouse,$skips_insane,double_jump,ledge_grab,spin,$soul|soul_critter,$soul|soul_lock",
+          "$gating_ok|als_penthouse,$skips_insane,double_jump,ledge_grab,spin,$soul|soul_critter,$soul|soul_lock"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Critter.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Critter.png"
@@ -18822,7 +18862,9 @@
           "unlock_als_penthouse,$rexspot|als_penthouse|4,$soul|soul_rex",
           "$gating_ok|als_penthouse,$rexspot|als_penthouse|4,$soul|soul_rex",
           "unlock_als_penthouse,double_jump,ledge_grab,push,$rexspot|als_penthouse|5,$soul|soul_rex",
-          "$gating_ok|als_penthouse,double_jump,ledge_grab,push,$rexspot|als_penthouse|5,$soul|soul_rex"
+          "$gating_ok|als_penthouse,double_jump,ledge_grab,push,$rexspot|als_penthouse|5,$soul|soul_rex",
+          "unlock_als_penthouse,$skips_hard,double_jump,ledge_grab,$rexspot|als_penthouse|5,$soul|soul_rex",
+          "$gating_ok|als_penthouse,$skips_hard,double_jump,ledge_grab,$rexspot|als_penthouse|5,$soul|soul_rex"
         ],
         "visibility_rules": [
           "set_rexsanity"
@@ -20736,7 +20778,9 @@
           "unlock_airport_infiltration,$hamm50|8|coin_airport_infiltration,double_jump,pole_vault,stomp,$soul|soul_hamm",
           "$gating_ok|airport_infiltration,$hamm50|8|coin_airport_infiltration,double_jump,pole_vault,stomp,$soul|soul_hamm",
           "unlock_airport_infiltration,$skips_hard,$hamm50|8|coin_airport_infiltration,double_jump,stomp,$soul|soul_hamm",
-          "$gating_ok|airport_infiltration,$skips_hard,$hamm50|8|coin_airport_infiltration,double_jump,stomp,$soul|soul_hamm"
+          "$gating_ok|airport_infiltration,$skips_hard,$hamm50|8|coin_airport_infiltration,double_jump,stomp,$soul|soul_hamm",
+          "unlock_airport_infiltration,$skips_insane,$hamm50|8|coin_airport_infiltration,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_hamm",
+          "$gating_ok|airport_infiltration,$skips_insane,$hamm50|8|coin_airport_infiltration,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_hamm"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png",
@@ -20841,7 +20885,9 @@
           "unlock_airport_infiltration,double_jump,passenger_tike:5,pole_vault,stomp,$soul|soul_pilot_tike",
           "$gating_ok|airport_infiltration,double_jump,passenger_tike:5,pole_vault,stomp,$soul|soul_pilot_tike",
           "unlock_airport_infiltration,$skips_hard,double_jump,passenger_tike:5,stomp,$soul|soul_pilot_tike",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,passenger_tike:5,stomp,$soul|soul_pilot_tike"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,passenger_tike:5,stomp,$soul|soul_pilot_tike",
+          "unlock_airport_infiltration,$skips_insane,passenger_tike:5,stomp,$soul|soul_pilot_tike",
+          "$gating_ok|airport_infiltration,$skips_insane,passenger_tike:5,stomp,$soul|soul_pilot_tike"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -20852,8 +20898,12 @@
         "access_rules": [
           "unlock_airport_infiltration,double_jump,ledge_grab,pole_vault,stomp,$soul|soul_rocky_gibraltar",
           "$gating_ok|airport_infiltration,double_jump,ledge_grab,pole_vault,stomp,$soul|soul_rocky_gibraltar",
+          "unlock_airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp,$soul|soul_rocky_gibraltar",
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp,$soul|soul_rocky_gibraltar",
           "unlock_airport_infiltration,$skips_hard,double_jump,ledge_grab,stomp,$soul|soul_rocky_gibraltar",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,ledge_grab,stomp,$soul|soul_rocky_gibraltar"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,ledge_grab,stomp,$soul|soul_rocky_gibraltar",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_rocky_gibraltar",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_rocky_gibraltar"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -20867,7 +20917,9 @@
           "unlock_airport_infiltration,$skips_easy_or_hard,double_jump,gadget_airport_infiltration_hover_boots,pole_climb,pole_vault,stomp",
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,gadget_airport_infiltration_hover_boots,pole_climb,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,stomp"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -20881,7 +20933,9 @@
           "unlock_airport_infiltration,$skips_easy_or_hard,double_jump,gadget_airport_infiltration_hover_boots,pole_climb,pole_vault,stomp",
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,gadget_airport_infiltration_hover_boots,pole_climb,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -20896,7 +20950,9 @@
           "unlock_airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,pole_vault,stomp,$soul|soul_stinky_pete",
           "$gating_ok|airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,pole_vault,stomp,$soul|soul_stinky_pete",
           "unlock_airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp,$soul|soul_stinky_pete",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp,$soul|soul_stinky_pete"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp,$soul|soul_stinky_pete",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_stinky_pete",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$soul|soul_stinky_pete"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Pizza Planet Token.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Pizza Planet Token.png"
@@ -20908,7 +20964,9 @@
           "unlock_airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,pole_vault,stomp",
           "$gating_ok|airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,gadget_airport_infiltration_hover_boots,stomp",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -20963,7 +21021,9 @@
           "unlock_airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp,$soul|soul_passenger_tike",
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp,$soul|soul_passenger_tike",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike",
+          "unlock_airport_infiltration,$skips_insane,ledge_grab,pole_climb,stomp,$soul|soul_passenger_tike",
+          "$gating_ok|airport_infiltration,$skips_insane,ledge_grab,pole_climb,stomp,$soul|soul_passenger_tike"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Passenger Tike.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Passenger Tike.png"
@@ -20977,7 +21037,9 @@
           "unlock_airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp,$soul|soul_passenger_tike",
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp,$soul|soul_passenger_tike",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$soul|soul_passenger_tike",
+          "unlock_airport_infiltration,$skips_insane,ledge_grab,pole_climb,stomp,$soul|soul_passenger_tike",
+          "$gating_ok|airport_infiltration,$skips_insane,ledge_grab,pole_climb,stomp,$soul|soul_passenger_tike"
         ],
         "chest_unopened_img": "images/ICONS/Missing Toys/Passenger Tike.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Toys/Passenger Tike.png"
@@ -20991,7 +21053,9 @@
           "unlock_airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp",
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp",
+          "unlock_airport_infiltration,$skips_insane,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,stomp"
         ],
         "chest_unopened_img": "images/ICONS/Missing Parts/Missing Mouth.png",
         "chest_opened_img": "images/ICONS_DIM/Missing Parts/Missing Mouth.png"
@@ -21003,7 +21067,9 @@
           "unlock_airport_infiltration,double_jump,missing_mouth,pole_vault,stomp,$soul|soul_mr_potato_head",
           "$gating_ok|airport_infiltration,double_jump,missing_mouth,pole_vault,stomp,$soul|soul_mr_potato_head",
           "unlock_airport_infiltration,$skips_hard,double_jump,missing_mouth,stomp,$soul|soul_mr_potato_head",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,missing_mouth,stomp,$soul|soul_mr_potato_head"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,missing_mouth,stomp,$soul|soul_mr_potato_head",
+          "unlock_airport_infiltration,$skips_insane,missing_mouth,stomp,$soul|soul_mr_potato_head",
+          "$gating_ok|airport_infiltration,$skips_insane,missing_mouth,stomp,$soul|soul_mr_potato_head"
         ],
         "chest_unopened_img": "images/ICONS/Collectables/Potato Head.png",
         "chest_opened_img": "images/ICONS_DIM/Collectables/Potato Head.png"
@@ -21015,7 +21081,9 @@
           "unlock_airport_infiltration,double_jump,pole_vault,stomp",
           "$gating_ok|airport_infiltration,double_jump,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp",
+          "unlock_airport_infiltration,$skips_insane,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,stomp"
         ],
         "visibility_rules": [
           "set_greenlasersanity"
@@ -21030,7 +21098,9 @@
           "unlock_airport_infiltration,double_jump,pole_vault,stomp",
           "$gating_ok|airport_infiltration,double_jump,pole_vault,stomp",
           "unlock_airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp",
+          "unlock_airport_infiltration,$skips_insane,ledge_grab,stomp",
+          "$gating_ok|airport_infiltration,$skips_insane,ledge_grab,stomp"
         ],
         "visibility_rules": [
           "set_batterysanity"
@@ -21046,12 +21116,16 @@
           "$gating_ok|airport_infiltration,double_jump,pole_vault,stomp,$rex_default,$soul|soul_rex",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp,$rex_default,$soul|soul_rex",
           "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$rex_default,$soul|soul_rex",
+          "unlock_airport_infiltration,$skips_insane,stomp,$rex_default,$soul|soul_rex",
+          "$gating_ok|airport_infiltration,$skips_insane,stomp,$rex_default,$soul|soul_rex",
           "unlock_airport_infiltration,$rexspot|airport_infiltration|1,$soul|soul_rex",
           "$gating_ok|airport_infiltration,$rexspot|airport_infiltration|1,$soul|soul_rex",
           "unlock_airport_infiltration,double_jump,pole_vault,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
           "$gating_ok|airport_infiltration,double_jump,pole_vault,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
           "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,stomp,$rexspot|airport_infiltration|2,$soul|soul_rex",
           "unlock_airport_infiltration,double_jump,pole_climb,pole_vault,stomp,$rexspot|airport_infiltration|3,$soul|soul_rex",
           "$gating_ok|airport_infiltration,double_jump,pole_climb,pole_vault,stomp,$rexspot|airport_infiltration|3,$soul|soul_rex",
           "unlock_airport_infiltration,double_jump,ledge_grab,pole_vault,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
@@ -21060,10 +21134,14 @@
           "$gating_ok|airport_infiltration,$skips_easy_or_hard,double_jump,pole_vault,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
           "unlock_airport_infiltration,$skips_hard,double_jump,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
           "$gating_ok|airport_infiltration,$skips_hard,double_jump,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
+          "unlock_airport_infiltration,$skips_insane,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
+          "$gating_ok|airport_infiltration,$skips_insane,stomp,$rexspot|airport_infiltration|4,$soul|soul_rex",
           "unlock_airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,pole_vault,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex",
           "$gating_ok|airport_infiltration,double_jump,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,pole_vault,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex",
           "unlock_airport_infiltration,$skips_hard,double_jump,pole_climb,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex",
-          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex"
+          "$gating_ok|airport_infiltration,$skips_hard,double_jump,pole_climb,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex",
+          "unlock_airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex",
+          "$gating_ok|airport_infiltration,$skips_insane,gadget_airport_infiltration_hover_boots,ledge_grab,pole_climb,stomp,$rexspot|airport_infiltration|5,$soul|soul_rex"
         ],
         "visibility_rules": [
           "set_rexsanity"
@@ -23142,7 +23220,9 @@
           "unlock_tarmac_trouble,$skips_easy_or_hard,double_jump,ledge_grab",
           "$gating_ok|tarmac_trouble,$skips_easy_or_hard,double_jump,ledge_grab",
           "unlock_tarmac_trouble,$skips_hard,double_jump",
-          "$gating_ok|tarmac_trouble,$skips_hard,double_jump"
+          "$gating_ok|tarmac_trouble,$skips_hard,double_jump",
+          "unlock_tarmac_trouble,$skips_insane,ledge_grab,pole_climb",
+          "$gating_ok|tarmac_trouble,$skips_insane,ledge_grab,pole_climb"
         ],
         "visibility_rules": [
           "set_hintblocksanity"

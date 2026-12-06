@@ -839,6 +839,65 @@ local function refreshHammMarks()
     setMark(code, done)
   end
 end
+-- 4.0.2: a character's, miniboss's or boss's soul gets the mark once every
+-- check that soul is needed for (its "Required Souls" in the logic sheet) is
+-- done -- Slinky's once his races are won, Hamm's once his 50 Coins Tokens or
+-- every shop slot are bought, a boss's once its defeat rewards are in. Only
+-- the checks this seed actually has count (a soul with none never gets it).
+-- Generated from logic_data's Required Souls; Hamm's shop slots added below.
+local SOUL_MARK_LOCS = {
+  soul_bo_peep = { 1966212166 },  -- AH/Missing Toys Token
+  soul_rc_car = { 1966212167, 1966212289 },  -- AH/Race Token; AN/Race Token
+  soul_mr_potato_head = { 1966212176, 1966212394, 1966212611, 1966212807, 1966212987 },  -- AH/Give Potato Head His Ear; CY/Give Potato Head His Eye; ATB/Give Potato Head His Arm; EH/Give Potato Head His Foot; AI/Give Potato Head His Mouth
+  soul_hamm = { 1966212165, 1966212287, 1966212383, 1966212506, 1966212600, 1966212709, 1966212796, 1966212882, 1966212976, 1966213081 },  -- AH/Hamm's 50 Coins Token; AN/Hamm's 50 Coins Token; CY/Hamm's 50 Coins Token; AaG/Hamm's 50 Coins Token; ATB/Hamm's 50 Coins Token; ASL/Hamm's 50 Coins Token; EH/Hamm's 50 Coins Token; AP/Hamm's 50 Coins Token; AI/Hamm's 50 Coins Token; TT/Hamm's 50 Coins Token
+  soul_sarge = { 1966212288 },  -- AN/Missing Toys Token
+  soul_foreman_tike = { 1966212384 },  -- CY/Missing Toys Token
+  soul_slinky = { 1966212385, 1966212508, 1966213083 },  -- CY/Race Token; AaG/Race Token; TT/Race Token
+  soul_mother_duck = { 1966212507 },  -- AaG/Missing Toys Token
+  soul_mama_chicken = { 1966212601 },  -- ATB/Missing Toys Token
+  soul_papa_chicken = { 1966212602, 1966212605 },  -- ATB/Race Token; ATB/Chick (Complete Race)
+  soul_mothership = { 1966212710 },  -- ASL/Missing Toys Token
+  soul_flying_saucer = { 1966212711 },  -- ASL/Race Token
+  soul_mama_mouse = { 1966212797 },  -- EH/Missing Toys Token
+  soul_papa_mouse = { 1966212798 },  -- EH/Race Token
+  soul_jessie = { 1966212883 },  -- AP/Missing Toys Token
+  soul_bullseye = { 1966212884 },  -- AP/Race Token
+  soul_rocky_gibraltar = { 1966212978 },  -- AI/Race Token
+  soul_pilot_tike = { 1966212977 },  -- AI/Missing Toys Token
+  soul_luggage_handler_tike = { 1966213082 },  -- TT/Missing Toys Token
+  soul_rex = { 1966212187, 1966212304, 1966212402, 1966212525, 1966212619, 1966212726, 1966212809, 1966212901, 1966212992, 1966213098 },  -- AH/Talk to Rex; AN/Talk to Rex; CY/Talk to Rex; AaG/Talk to Rex; ATB/Talk to Rex; ASL/Talk to Rex; EH/Talk to Rex; AP/Talk to Rex; AI/Talk to Rex; TT/Talk to Rex
+  soul_tin_robot = { 1966212169 },  -- AH/Boss Token
+  soul_zurg_kite = { 1966212291 },  -- AN/Boss Token
+  soul_jackhammer = { 1966212387, 1966217444 },  -- CY/Boss Token; CY coin Floor 4 - Jackhammer
+  soul_clown_top = { 1966212510, 1966217622 },  -- AaG/Boss Token; AaG coin Boss Arena - Clowntop
+  soul_dinosaur = { 1966212604 },  -- ATB/Boss Token
+  soul_buzz_lightyear_buggy = { 1966212713 },  -- ASL/Boss Token
+  soul_spider_gunro = { 1966212800, 1966218024 },  -- EH/Boss Token; EH coin Boss Arena - Spider Gunro
+  soul_gunslinger = { 1966212886 },  -- AP/Boss Token
+  soul_stinky_pete = { 1966212980 },  -- AI/Boss Token
+  soul_blacksmith = { 1966213085 },  -- TT/Boss Token
+  soul_slime_time = { 1966212526, 1966212527, 1966212528 },  -- ST/Defeat Reward 1; ST/Defeat Reward 2; ST/Green Laser
+  soul_bombs_away = { 1966212305, 1966212306 },  -- BA/Defeat Reward 1; BA/Defeat Reward 2
+  soul_toy_barn_encounter = { 1966212727, 1966212728 },  -- TBE/Defeat Reward 1; TBE/Defeat Reward 2
+  soul_zurg = { 1966212902, 1966212903 },  -- EEZ/Defeat Reward 1; EEZ/Defeat Reward 2
+}
+for li = 0, 9 do                       -- Hamm's Shop: every slot of every level
+  for s = 0, 5 do table.insert(SOUL_MARK_LOCS.soul_hamm, SHOP_SLOT1_ID + 10 * li + s) end
+end
+local IN_SEED = nil   -- id -> true for every check this seed has (nil: unknown)
+local function refreshSoulMarks()
+  local checked = TS2_CHECKED or {}
+  for code, ids in pairs(SOUL_MARK_LOCS) do
+    local any, done = false, true
+    for _, id in ipairs(ids) do
+      if IN_SEED == nil or IN_SEED[id] then
+        any = true
+        if not checked[id] then done = false; break end
+      end
+    end
+    setMark(code, any and done)
+  end
+end
 local function refreshGoalMarks()
   if not SETTINGS then
     for _, c in ipairs(GOAL_MARK_CODES) do setMark(c, false) end
@@ -859,12 +918,14 @@ local function refreshGoalMarks()
   end
   setMark("mission_star", stars)
   refreshHammMarks()
+  refreshSoulMarks()
 end
 local function resetMarks()
   DELIVERED = {}
   for _, code in pairs(DELIVERED_BY_LOC) do setMark(code, false) end
   for _, c in ipairs(GOAL_MARK_CODES) do setMark(c, false) end
   for _, c in pairs(COIN_CODE_BY_AB) do setMark(c, false) end
+  for c, _ in pairs(SOUL_MARK_LOCS) do setMark(c, false) end
 end
 local function markDelivered(id)
   local code = DELIVERED_BY_LOC[id]
@@ -885,8 +946,14 @@ local function onClear(slot_data)
     resetLocations()
     applySettings(slot_data)
     TS2_CHECKED = {}
+    IN_SEED = nil
     if Archipelago.CheckedLocations then
       for _,id in ipairs(Archipelago.CheckedLocations) do clearLoc(id); TS2_CHECKED[id] = true; markDelivered(id) end
+    end
+    if Archipelago.MissingLocations then   -- every check is checked or missing
+      IN_SEED = {}
+      for _,id in ipairs(Archipelago.MissingLocations) do IN_SEED[id] = true end
+      for id, _ in pairs(TS2_CHECKED) do IN_SEED[id] = true end
     end
     recomputeCoinCounts()
     refreshGoalMarks()
