@@ -1,6 +1,12 @@
 {
   "versions": [
     {
+      "package_version": "4.0.2",
+      "download_url": "https://github.com/imklubb/Toy-Story-2-Poptracker/archive/refs/tags/4.0.2.zip",
+      "sha256": "ba0cfdf087b49a0928214e2487991c11143de1b4939d7ef06ad56ff0673d30a5",
+      "changelog": []
+    },
+    {
       "package_version": "4.0.1",
       "download_url": "https://github.com/imklubb/Toy-Story-2-Poptracker/archive/refs/tags/4.0.1.zip",
       "sha256": "f9b6a9e726481a57a586abb7375ba2b96c5a6c484165856490876b69f0208900",
